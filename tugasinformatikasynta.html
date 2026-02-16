@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sekolah - materi yang di pelajari</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Selamat Datang di Dermaga.ID</h1>
+        <p>Cari materi pelajaran di sini yaa.</p>
+    </header>
+    
+    <main>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Cari materi (mis: Matematika, Bahasa Indonesia)">
+            <button onclick="searchMaterials()">Cari</button>
+        </div>
+        
+        <div id="materialsList">
+            <h2>Daftar Materi</h2>
+            <ul>
+    <ul>
+
+    <li>
+        <strong>Matematika</strong>
+        <p class="deskripsi">
+            <b>Aljabar Dasar</b> → Materi tentang penggunaan huruf dan simbol untuk mewakili angka dalam perhitungan.<br><br>
+            <b>Persamaan Linear</b> → Persamaan matematika dengan satu variabel yang berpangkat satu.<br><br>
+            <b>Trigonometri Dasar</b> → Materi tentang hubungan antara sudut dan sisi pada segitiga.
+        </p>
+    </li>
+
+    <li>
+        <strong>Bahasa Indonesia</strong>
+        <p class="deskripsi">
+            <b>Teks Laporan Hasil Observasi</b> → Teks yang berisi informasi berdasarkan hasil pengamatan.<br><br>
+            <b>Teks Anekdot</b> → Cerita singkat yang lucu dan mengandung pesan.<br><br>
+            <b>Teks Eksposisi</b> → Teks yang menjelaskan suatu informasi secara jelas dan logis.
+        </p>
+    </li>
+
+    <li>
+        <strong>Bahasa Inggris</strong>
+        <p class="deskripsi">
+            <b>Simple Present Tense</b> → Digunakan untuk menyatakan kebiasaan atau fakta umum.<br><br>
+            <b>Descriptive Text</b> → Teks yang menggambarkan seseorang, tempat, atau benda.<br><br>
+            <b>Introducing Self</b> → Cara memperkenalkan diri dalam bahasa Inggris.
+        </p>
+    </li>
+
+    <li>
+        <strong>IPAS</strong>
+        <p class="deskripsi">
+            <b>Ekosistem</b> → Hubungan antara makhluk hidup dan lingkungannya.<br><br>
+            <b>Perubahan Iklim</b> → Perubahan suhu dan pola cuaca dalam jangka panjang.<br><br>
+            <b>Energi Terbarukan</b> → Sumber energi yang dapat diperbarui seperti matahari dan angin.
+        </p>
+    </li>
+
+    <li>
+        <strong>PPKn</strong>
+        <p class="deskripsi">
+            <b>Hak dan Kewajiban</b> → Sesuatu yang harus diterima dan dilakukan warga negara.<br><br>
+            <b>Norma</b> → Aturan yang berlaku dalam kehidupan bermasyarakat.<br><br>
+            <b>Sistem Pemerintahan</b> → Cara suatu negara mengatur dan menjalankan kekuasaan.
+        </p>
+    </li>
+
+    <li>
+        <strong>Produktif Jurusan RPL</strong>
+        <p class="deskripsi">
+            <b>Dasar Pemrograman</b> → Konsep awal dalam membuat program komputer.<br><br>
+            <b>HTML & CSS</b> → Bahasa untuk membuat dan mendesain tampilan website.<br><br>
+            <b>Algoritma</b> → Langkah-langkah logis untuk menyelesaikan masalah.
+        </p>
+    </li>
+
+    <li>
+        <strong>Informatika</strong>
+        <p class="deskripsi">
+            <b>Sistem Komputer</b> → Bagian-bagian yang membentuk komputer dan cara kerjanya.<br><br>
+            <b>Jaringan Dasar</b> → Cara komputer saling terhubung dan berbagi data.<br><br>
+            <b>Keamanan Data</b> → Cara melindungi data dari akses yang tidak sah.
+        </p>
+    </li>
+
+    <li>
+        <strong>Bahasa Sunda</strong>
+        <p class="deskripsi">
+            <b>Paguneman</b> → Percakapan dalam bahasa Sunda.<br><br>
+            <b>Carita Pondok</b> → Cerita pendek dalam bahasa Sunda.<br><br>
+            <b>Aksara Sunda</b> → Sistem tulisan tradisional Sunda.
+        </p>
+    </li>
+
+    <li>
+        <strong>Agama</strong>
+        <p class="deskripsi">
+            <b>Iman kepada Allah</b> → Meyakini keberadaan dan kekuasaan Allah.<br><br>
+            <b>Akhlak Terpuji</b> → Perilaku baik yang diajarkan dalam agama.<br><br>
+            <b>Sejarah Islam</b> → Perkembangan agama Islam dari masa ke masa.
+        </p>
+    </li>
+
+</ul>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; Semoga materinya ada yaa.</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffe6f0;
+    color: #ff1493;
+}
+
+header {
+    background-color: #ff69b4;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.search-container {
+    text-align: center;
+    margin: 20px;
+}
+
+#searchInput {
+    padding: 10px;
+    width: 300px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #ff69b4;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ff1493;
+}
+
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    padding: 10px;
+    border-bottom: 1px solid #ffb6c1;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #ff69b4;
+    color: white;
+}
+.deskripsi {
+    font-size: 14px;
+    color: #ff69b4;
+    margin-top: 8px;
+}
+</style>
+<script>
+function searchMaterials() {
+    let input = document.getElementById("searchInput").value.toLowerCase();
+    let list = document.getElementById("materialsList");
+    let items = list.getElementsByTagName("li");
+
+    for (let i = 0; i < items.length; i++) {
+        let text = items[i].innerText.toLowerCase();
+        
+        if (text.includes(input)) {
+            items[i].style.display = "";
+        } else {
+            items[i].style.display = "none";
+        }
+    }
+}
+
+</script>
+</body>
+</html>
